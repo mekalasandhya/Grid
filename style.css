@@ -1,0 +1,34 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #1f2544;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 10px;
+}
+.box {
+  border-radius: 6px;
+}
+
+.green {
+     background: #24b424; 
+    }
+.red {
+    background: red;
+ }
+.yellow {
+     background: yellow;
+     }
+.tall {
+  grid-row: span 3;
+}
+
+.wide {
+  grid-column: span 2;
+}
